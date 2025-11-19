@@ -3,16 +3,6 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.jesusfilmmedia.android.jesusfilm",
-      "sha256_cert_fingerprints": [
-        "4F:C6:5E:9F:18:CC:D3:CF:C1:68:8E:23:CB:4C:B2:9B:84:62:36:84:8F:6A:37:50:02:D9:40:3A:10:62:8B:93"
-      ]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
       "package_name": "com.jesusfilmmedia.android.jesusfilm.debug",
       "sha256_cert_fingerprints": [
         "F3:9F:C4:4D:42:F5:25:90:CD:4D:75:67:2C:9F:5F:B1:1B:6A:61:9B:C6:ED:65:CA:2E:39:03:82:3C:E8:50:D1"
