@@ -45,7 +45,7 @@
                 const params = new URLSearchParams(window.location.search);
                 const token = params.get('token') || '';
                 const email = params.get('email') || '';
-                window.location.href = `intent://10.0.2.2:8080/users/verify?token=${token}&email=${email}#Intent;scheme=http;package=com.jesusfilmmedia.android.jesusfilm.debug;end`;
+                window.location.href = `intent://up-tandem.github.io/jfp/users/verify?token=${token}&email=${email}#Intent;scheme=https;package=com.jesusfilmmedia.android.jesusfilm;end`;
             }
             // Auto-try to open app after 1 second
             setTimeout(openApp, 1000);
